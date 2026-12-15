@@ -40,5 +40,4 @@ Furthermore, this was just a first iteration design where we underestimated the 
 [![Watch the video](https://img.youtube.com/vi/p2H8cW7Wuto/0.jpg)](https://youtu.be/p2H8cW7Wuto)
 
 **3D Printed Prototype**
-[![Watch the video](https://img.youtube.com/vi/VIDEO_ID/0.jpg)](https://www.youtube.com/shorts/VIDEO_ID)
-
+[![Watch the video](https://img.youtube.com/vi/p2H8cW7Wuto/hqdefault.jpg)](https://youtu.be/p2H8cW7Wuto)
